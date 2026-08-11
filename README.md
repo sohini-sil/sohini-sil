@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi there! 👋 I'm Sohini Sil
+First-year Computer Science student building a strong foundation in programming, algorithms, and software development.
 
-<!--
-**sohini-sil/sohini-sil** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Passionate about learning new technologies and turning creative ideas into working code.
 
-Here are some ideas to get you started:
+💻 Tech Stack & Tools
+Languages: Python • C++ • Java • HTML/CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Tools & IDEs: Git • VS Code • Linux
+
+🌱 What I'm Up To
+🔭 Currently learning: Data Structures & Algorithms and Object-Oriented Programming.
+
+🌱 Exploring: Open-source projects and web development basics.
+
+📫 How to reach me:sohini.sil@outlook.com
